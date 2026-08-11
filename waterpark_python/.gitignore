@@ -1,0 +1,13 @@
+# 仮想環境（容量が大きくGitHubに上げる必要がないため）
+venv/
+env/
+
+# Pythonのキャッシュ
+__pycache__/
+*.pyc
+
+# データベース（開発用のローカルDB）
+db.sqlite3
+
+# VS Codeの設定ファイル
+.vscode/
